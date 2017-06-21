@@ -12,3 +12,13 @@ Regarder les paramètres rentrer dans les fichiers suivant :
 sudo apt-get install python3
 sudo apt-get install python3-pip
 ----
+
+
+== Installation Flask
+----
+sudo pip3 install flask
+----
+Si proxy :
+----
+sudo pip3 --proxy http://adresse_proxy:port_proxy install flask
+----
