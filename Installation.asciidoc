@@ -8,3 +8,7 @@ Regarder les paramètres rentrer dans les fichiers suivant :
 ----
 
 == Installation Python
+----
+sudo apt-get install python3
+sudo apt-get install python3-pip
+----
