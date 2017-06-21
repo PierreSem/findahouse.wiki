@@ -26,5 +26,5 @@ sudo pip3 --proxy http://adresse_proxy:port_proxy install flask
 === Installation des dépendances de Flask
 SQLAlchemy :
 ----
-sudo pip3 --proxy http://adresse_proxy:port_proxy install Flask-SQLAlchemy
+sudo pip3 install Flask-SQLAlchemy
 ----
