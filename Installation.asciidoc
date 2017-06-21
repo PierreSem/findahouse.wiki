@@ -1,0 +1,8 @@
+= Installation
+
+==  Configuration Proxy
+Regarder les paramètres rentrer dans les fichiers suivant :
+----
+/etc/apt/apt.conf
+/etc/environment
+----
