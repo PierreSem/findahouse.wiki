@@ -1,1 +1,33 @@
 = Configuration de la base de donnée MySQL
+
+Première connexion à la base de donnée avec l'utilisateur root :
+----
+mysql -u root -p
+----
+Création d'un utilisateur USER :
+
+GRANT ALL PRIVILEGES ON elevage.* TO 'USER'@'localhost' IDENTIFIED BY 'mot_de_passe';
+
+Connexion à l'utilisateur USER :
+
+sudo mysql -u USER -p --default-character-set=utf8
+
+Creation de la base de donnée :
+
+CREATE DATABASE nom_base CHARACTER SET 'utf8';
+
+Suppression de la base :
+
+DROP DATABASE nom_base;
+
+Utilisation de la base de donnée :
+
+USE nom_base;
+
+Visualiser les table d'une base :
+
+SHOW TABLES;
+
+Description d'une table :
+
+DESCRIBE nom_tables;
