@@ -4,30 +4,33 @@ Première connexion à la base de donnée avec l'utilisateur root :
 ----
 mysql -u root -p
 ----
-Création d'un utilisateur USER :
-
-GRANT ALL PRIVILEGES ON elevage.* TO 'USER'@'localhost' IDENTIFIED BY 'mot_de_passe';
-
-Connexion à l'utilisateur USER :
-
+Création d'un utilisateur tipi avec mot de passe tipi :
+----
+GRANT ALL PRIVILEGES ON geodata.* TO 'tipi'@'localhost' IDENTIFIED BY 'tipi';
+----
+Connexion à l'utilisateur tipi :
+----
 sudo mysql -u USER -p --default-character-set=utf8
-
+----
 Creation de la base de donnée :
-
-CREATE DATABASE nom_base CHARACTER SET 'utf8';
+----
+CREATE DATABASE geodata CHARACTER SET 'utf8';
+----
+== Complément d'information
 
 Suppression de la base :
-
-DROP DATABASE nom_base;
-
+----
+DROP DATABASE geodata;
+----
 Utilisation de la base de donnée :
-
-USE nom_base;
-
+----
+USE geodata;
+----
 Visualiser les table d'une base :
-
+----
 SHOW TABLES;
-
+----
 Description d'une table :
-
+----
 DESCRIBE nom_tables;
+----
