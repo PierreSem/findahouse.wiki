@@ -34,6 +34,7 @@ sudo pip3 --proxy http://adresse_proxy:port_proxy install flask
 sudo pip3 install Flask-SQLAlchemy
 ----
 L'utilisation de SQLAlchemy sera arrété à moyen terme.
+
 ==== flask-login
 ----
 sudo pip3 install flask-login
