@@ -1,1 +1,1 @@
-Configuration de la base de donnée
+= Configuration de la base de donnée MySQL
