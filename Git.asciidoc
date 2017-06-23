@@ -1,0 +1,23 @@
+= Utilisation de Git
+
+== Installation de Git
+----
+sudo apt-get install git
+----
+
+== Configuration de git
+Rajouter de la coloration syntaxique pour les messages consoles Git
+----
+git config --global color.diff auto
+git config --global color.status auto
+git config --global color.branch auto
+----
+Il faut également configurer son pseudo :
+----
+git config --global user.name "votre_pseudo"
+----
+Ensuite l'e-mail :
+----
+git config --global user.email moi@email.com
+----
+L'ensemble de ces paramètres est accessible dans le fichier ~/.gitconfig.
