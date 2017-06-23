@@ -81,7 +81,13 @@ git clone lienFourniParGitHub
 ----
 
 == Sauvegarder son projet sur Github
-Lorsque vous travaillez sur un projet sur votre machine, il est important d'avoir un backup de votre code sur une autre machine, au cas où la vôtre tombe en panne par exemple. Une fois que vous avez travaillé sur votre code et effectué vos commits, vous allez donc les envoyer sur un remote, c'est-à-dire une autre machine qui peut être : 
+Lorsque vous travaillez sur un projet sur votre machine, il est important d'avoir un backup de votre code sur une autre machine, au cas où la vôtre tombe en panne par exemple. Une fois que vous avez travaillé sur votre code et effectué vos commits, vous allez donc les envoyer sur un remote, c'est-à-dire une autre machine qui peut être. Cependant vous devez creer un repertoire sur github pour acceuillir le projet.
+
+Lorsque le répertoire est créer, on doit taper la ligne de commande suivante pour dire à git d'envoyer le projet local dans le depot distant.
+----
+git remote add origin https://github.com/PierreSem/findahouse.git
+----
+
 
 == Utiliser Github avec un proxy
 ----
