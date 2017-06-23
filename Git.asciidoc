@@ -71,3 +71,11 @@ Pour revenir à votre branche principale (au commit le plus récent), on utilise
 ----
 git checkout master
 ----
+
+=== Récuperer un projet github
+À partir de GitHub, vous pouvez copier un repository sur votre machine. Pour cela, il vous suffit de rechercher le repository qui vous intéresse sur GitHub, de vous y placer, puis d'utiliser l'option "clone URL" en bas à droite de l'écran. 
+
+Cette option vous propose un lien SSH, HTTPS ou Subversion. Ici, nous allons choisir un lien HTTPS, le copier, puis coller ce lien en utilisant la commande git clone dans le dossier que vous aurez choisi sur votre machine : 
+----
+git clone lienFourniParGitHub 
+----
