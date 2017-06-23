@@ -24,6 +24,7 @@ L'ensemble de ces paramètres est accessible dans le fichier ~/.gitconfig.
 
 == Création d'un projet
 La première étape consite à créer un répertoire, par exemple toto.
+=== Création du dépot
 Puis on se positionne dans le répertoire afin d'initialiser le depot git la commande suivante :
 ----
 git init 
@@ -48,4 +49,13 @@ L'affichage du log est obtenu avec la commande :
 ----
 git log
 ----
-
+=== Mise à jou du depot
+La mise à jour du dépot est obtenu avec l'action suivante :
+----
+git add titi.py
+git commit
+----
+Cette étape peut être effectué en une étape :
+----
+git commit -a
+----
