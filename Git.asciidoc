@@ -61,3 +61,13 @@ Cette étape peut être effectué en une étape :
 git commit -a
 ----
 L'option  -a demande à Git de mettre à jour les fichiers déjà existants dans son index.
+
+=== Allez à un commit donné
+Lorsque vous effectuez une série de commits sur un projet, il peut vous arriver de vouloir remonter dans le temps à la recherche d'erreurs éventuelles par exemple. Pour vous positionner sur un commit donné de votre historique, il vous suffit d'utiliser la commande git checkout de la façon suivante : 
+----
+git checkout SHADuCommit
+----
+Pour revenir à votre branche principale (au commit le plus récent), on utilise la même commande : 
+----
+git checkout master
+----
