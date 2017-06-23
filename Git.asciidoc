@@ -44,4 +44,8 @@ Il est possible de rajouter un commentaire qui sera log :+1:
 ----
 git commit -m 'commentaires de toto'
 ----
+L'affichage du log est obtenu avec la commande :
+----
+git log
+----
 
