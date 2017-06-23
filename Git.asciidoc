@@ -28,3 +28,11 @@ Puis on se positionne dans le répertoire afin d'initialiser le depot git la com
 ----
 git init 
 ----
+Dès qu'un fichier est créer dans toto (par exemple titi.py), on le rajoute au depot git avec la commande :
+----
+git add titi.py
+----
+Ou on peut rajouter l'ensemble des fichier avec :
+----
+git add .
+----
