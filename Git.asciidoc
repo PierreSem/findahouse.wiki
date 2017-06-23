@@ -87,6 +87,14 @@ Lorsque le répertoire est créer, on doit taper la ligne de commande suivante p
 ----
 git remote add origin https://github.com/PierreSem/findahouse.git
 ----
+Envoyer son depot local sur le depot distant :
+----
+git push origin master
+----
+Récuperer le depot distant
+----
+git pull origin master
+----
 
 
 == Utiliser Github avec un proxy
