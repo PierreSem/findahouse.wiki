@@ -21,3 +21,9 @@ Ensuite l'e-mail :
 git config --global user.email moi@email.com
 ----
 L'ensemble de ces paramètres est accessible dans le fichier ~/.gitconfig.
+== Création d'un projet
+La première étape consite à créer un répertoire, par exemple toto.
+Puis on se positionne dans le répertoire afin d'initialiser le depot git la commande suivante :
+----
+git init 
+----
