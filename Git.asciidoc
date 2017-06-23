@@ -60,3 +60,4 @@ Cette étape peut être effectué en une étape :
 ----
 git commit -a
 ----
+L'option  -a demande à Git de mettre à jour les fichiers déjà existants dans son index.
