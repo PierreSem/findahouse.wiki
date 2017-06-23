@@ -82,3 +82,16 @@ git clone lienFourniParGitHub
 
 == Sauvegarder son projet sur Github
 Lorsque vous travaillez sur un projet sur votre machine, il est important d'avoir un backup de votre code sur une autre machine, au cas où la vôtre tombe en panne par exemple. Une fois que vous avez travaillé sur votre code et effectué vos commits, vous allez donc les envoyer sur un remote, c'est-à-dire une autre machine qui peut être : 
+
+== Utiliser Github avec un proxy
+----
+git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
+----
+If you decide at any time to reset this proxy and work without proxy:
+----
+git config --global --unset http.proxy
+----
+Finally, to check the currently set proxy:
+----
+git config --global --get http.proxy
+----
