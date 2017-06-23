@@ -36,3 +36,12 @@ Ou on peut rajouter l'ensemble des fichier avec :
 ----
 git add .
 ----
+La prise en compte des modification est effectué via la commande commit :
+----
+git commit 
+----
+Il est possible de rajouter un commentaire qui sera log :+1: 
+----
+git commit -m 'commentaires de toto'
+----
+
