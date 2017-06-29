@@ -10,7 +10,7 @@ GRANT ALL PRIVILEGES ON geodata.* TO 'tipi'@'localhost' IDENTIFIED BY 'tipi';
 ----
 Connexion à l'utilisateur tipi :
 ----
-sudo mysql -u USER -p --default-character-set=utf8
+sudo mysql -u tipi -p --default-character-set=utf8
 ----
 Creation de la base de donnée :
 ----
