@@ -32,6 +32,8 @@ sudo pip3 --proxy http://adresse_proxy:port_proxy install flask
 ==== SQLAlchemy 
 ----
 sudo pip3 install Flask-SQLAlchemy
+sudo pip3 install mysqlclient
+
 ----
 L'utilisation de SQLAlchemy sera arrété à moyen terme.
 
