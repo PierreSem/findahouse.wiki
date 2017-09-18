@@ -20,7 +20,7 @@ sudo apt-get install python3-pip
 
 == Installation de la connexion avec Python
 ----
-sudo pat-get install python3-mysql.connector
+sudo apt-get install python3-mysql.connector
 ----
 ou 
 ----
